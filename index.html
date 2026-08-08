@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Atharva Ajansondkar — atharvaajansondkar.com</title>
+  <meta name="description" content="Demo page for Atharva Ajansondkar, hosted on atharvaajansondkar.com via GitHub Pages." />
+  <style>
+    :root {
+      --bg: #0b0f19;
+      --panel: #111827;
+      --accent: #f5c518;
+      --text: #e5e7eb;
+      --dim: #9ca3af;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: radial-gradient(1200px 600px at 50% -10%, #1a2332 0%, var(--bg) 55%);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+    }
+    .card {
+      background: var(--panel);
+      border: 1px solid #1f2937;
+      border-radius: 16px;
+      padding: 3rem 3.5rem;
+      max-width: 560px;
+      width: 100%;
+      text-align: center;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.45);
+    }
+    .badge {
+      display: inline-block;
+      font-size: 0.75rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      border: 1px solid rgba(245, 197, 24, 0.35);
+      border-radius: 999px;
+      padding: 0.3rem 0.8rem;
+      margin-bottom: 1.5rem;
+    }
+    h1 { font-size: 1.9rem; font-weight: 700; margin-bottom: 0.5rem; }
+    h1 .dot { color: var(--accent); }
+    .domain {
+      font-size: 1.05rem;
+      color: var(--dim);
+      margin-bottom: 1.5rem;
+      font-family: "Cascadia Code", Consolas, monospace;
+    }
+    p.lead { color: var(--text); line-height: 1.6; margin-bottom: 2rem; }
+    .status {
+      border-top: 1px solid #1f2937;
+      padding-top: 1.25rem;
+      font-size: 0.85rem;
+      color: var(--dim);
+    }
+    .status strong { color: #34d399; font-weight: 600; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <span class="badge">GitHub Pages · Live Demo</span>
+    <h1>Atharva Ajansondkar<span class="dot">.</span></h1>
+    <div class="domain">https://atharvaajansondkar.com</div>
+    <p class="lead">
+      This page is a demo hosted on your custom domain through GitHub Pages.
+      The source lives in a public repository on GitHub, and a <code>CNAME</code>
+      record points this domain to it.
+    </p>
+    <div class="status">
+      <strong>&#10003; Custom domain active</strong> &nbsp;·&nbsp;
+      <a href="https://github.com/ajansondkar-atharva/atharvaajansondkar.com" target="_blank" rel="noopener">View source repo</a>
+    </div>
+  </div>
+</body>
+</html>
